@@ -2,7 +2,6 @@ package dev.egoist.music
 
 object CoreBridge {
     init {
-        System.loadLibrary("mygocore")
         System.loadLibrary("mygobridge")
     }
 
